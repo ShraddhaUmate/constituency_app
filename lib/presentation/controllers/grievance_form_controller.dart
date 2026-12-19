@@ -5,6 +5,8 @@ import '../../data/models/client_model.dart';
 import '../../data/models/ward_model.dart';
 import '../../domain/repositories/client_repository.dart';
 
+import 'package:image_picker/image_picker.dart';
+
 class GrievanceFormController extends GetxController {
   final ClientRepository _repository;
   GrievanceFormController(this._repository);
@@ -30,6 +32,24 @@ class GrievanceFormController extends GetxController {
   final selectedWard = Rxn<WardModel>();
   final category = RxnString();
   final sentiment = RxnString();
+
+  final photoPath = RxnString();
+  final ImagePicker _picker = ImagePicker();
+
+  Future<void> pickPhoto(ImageSource source) async {
+    try {
+      final file = await _picker.pickImage(
+        source: source,
+        maxWidth: 1280,
+        imageQuality: 80,
+      );
+      if (file != null) photoPath.value = file.path;
+    } catch (_) {
+      Get.snackbar('Photo error', 'Could not get the photo. Please try again.');
+    }
+  }
+
+  void removePhoto() => photoPath.value = null;
 
   @override
   void onInit() {

@@ -6,6 +6,8 @@ import '../../core/utils/validators.dart';
 import '../../data/models/client_model.dart';
 import '../../data/models/ward_model.dart';
 import '../controllers/grievance_form_controller.dart';
+import '../widgets/photo_picker_field.dart';
+
 
 class GrievanceFormScreen extends GetView<GrievanceFormController> {
   const GrievanceFormScreen({super.key});
@@ -132,6 +134,8 @@ class GrievanceFormScreen extends GetView<GrievanceFormController> {
                 ],
               ),
             ),
+            const SizedBox(height: 16),
+            const PhotoPickerField(),
             const SizedBox(height: 16),
             TextFormField(
               controller: controller.notesController,
