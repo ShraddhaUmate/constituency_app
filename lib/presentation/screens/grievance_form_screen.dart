@@ -149,9 +149,18 @@ class GrievanceFormScreen extends GetView<GrievanceFormController> {
               validator: Validators.notes,
             ),
             const SizedBox(height: 16),
-            FilledButton(
-              onPressed: controller.submit,
-              child: const Text('Save Grievance'),
+            Obx(
+                  () => FilledButton(
+                onPressed:
+                controller.isSaving.value ? null : controller.submit,
+                child: controller.isSaving.value
+                    ? const SizedBox(
+                  height: 20,
+                  width: 20,
+                  child: CircularProgressIndicator(strokeWidth: 2),
+                )
+                    : const Text('Save Grievance'),
+              ),
             ),
           ],
         ),

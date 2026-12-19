@@ -1,12 +1,19 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:hive_flutter/hive_flutter.dart';
 
-
-
+import 'data/datasources/grievance_local_datasource.dart';
 import 'presentation/bindings/app_binding.dart';
 import 'presentation/screens/main_shell.dart';
 
-void main() {
+
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Hive.initFlutter();
+  await Hive.openBox<String>(GrievanceLocalDataSource.boxName);
+
+
   runApp(const MyApp());
 }
 
