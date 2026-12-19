@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-import 'presentation/bindings/dashboard_binding.dart';
-import 'presentation/screens/dashboard_screen.dart';
+
+
+import 'presentation/bindings/app_binding.dart';
+import 'presentation/screens/main_shell.dart';
 
 void main() {
   runApp(const MyApp());
@@ -20,8 +22,8 @@ class MyApp extends StatelessWidget {
         colorSchemeSeed: const Color(0xFF1B3A5C),
         useMaterial3: true,
       ),
-      initialBinding: DashboardBinding(),
-      home: const DashboardScreen(),
+      initialBinding: AppBinding(),
+      home: const MainShell(),
     );
   }
 }
