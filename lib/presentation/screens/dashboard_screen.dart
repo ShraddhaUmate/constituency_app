@@ -4,6 +4,7 @@ import '../widgets/kpi_section.dart';
 import '../controllers/dashboard_controller.dart';
 import '../widgets/client_profile_card.dart';
 import '../widgets/client_selector.dart';
+import '../widgets/ward_summary_section.dart';
 
 class DashboardScreen extends GetView<DashboardController> {
   const DashboardScreen({super.key});
@@ -41,7 +42,13 @@ class DashboardScreen extends GetView<DashboardController> {
             ClientSelector(),
             Expanded(
               child: SingleChildScrollView(
-                child: Column(children: [ClientProfileCard(), KpiSummarySection()]),              ),
+                child: Column(
+        children: [
+        ClientProfileCard(),
+        KpiSummarySection(),
+        WardSummarySection(),
+        ],
+        ),              ),
             ),
           ],
         );
