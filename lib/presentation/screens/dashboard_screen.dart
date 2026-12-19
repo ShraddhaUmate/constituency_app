@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-
+import '../widgets/kpi_section.dart';
 import '../controllers/dashboard_controller.dart';
 import '../widgets/client_profile_card.dart';
 import '../widgets/client_selector.dart';
@@ -41,8 +41,7 @@ class DashboardScreen extends GetView<DashboardController> {
             ClientSelector(),
             Expanded(
               child: SingleChildScrollView(
-                child: Column(children: [ClientProfileCard()]),
-              ),
+                child: Column(children: [ClientProfileCard(), KpiSummarySection()]),              ),
             ),
           ],
         );
