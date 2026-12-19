@@ -1,0 +1,81 @@
+{
+  "clients": [
+    {
+      "id": "c1", "name": "Siddharth Shirole", "constituency": "Shivajinagar", "region": "Pune",
+      "totalVoters": 221500, "totalBooths": 242, "voterOutreachPercent": 68,
+      "grievancesResolved": 328, "grievancesPending": 128,
+      "sentiment": { "positive": 48, "neutral": 30, "negative": 22 },
+      "wards": [
+        { "id": "c1w1", "name": "Deccan Gymkhana", "voters": 78000, "booths": 85, "outreachPercent": 72, "resolved": 120, "pending": 35, "sentiment": "Positive" },
+        { "id": "c1w2", "name": "Model Colony", "voters": 69000, "booths": 76, "outreachPercent": 68, "resolved": 98, "pending": 41, "sentiment": "Neutral" },
+        { "id": "c1w3", "name": "Bhamburda", "voters": 74500, "booths": 81, "outreachPercent": 64, "resolved": 110, "pending": 52, "sentiment": "Negative" }
+      ]
+    },
+    {
+      "id": "c2", "name": "Rahul Kalate", "constituency": "Chinchwad", "region": "PCMC, Pune",
+      "totalVoters": 249000, "totalBooths": 272, "voterOutreachPercent": 70,
+      "grievancesResolved": 405, "grievancesPending": 143,
+      "sentiment": { "positive": 52, "neutral": 28, "negative": 20 },
+      "wards": [
+        { "id": "c2w1", "name": "Chinchwadgaon", "voters": 82000, "booths": 90, "outreachPercent": 70, "resolved": 140, "pending": 45, "sentiment": "Positive" },
+        { "id": "c2w2", "name": "Kalewadi", "voters": 76000, "booths": 84, "outreachPercent": 65, "resolved": 105, "pending": 60, "sentiment": "Neutral" },
+        { "id": "c2w3", "name": "Pimple Saudagar", "voters": 91000, "booths": 98, "outreachPercent": 74, "resolved": 160, "pending": 38, "sentiment": "Positive" }
+      ]
+    },
+    {
+      "id": "c3", "name": "Atul Bhosale", "constituency": "Karad South", "region": "Satara",
+      "totalVoters": 154000, "totalBooths": 170, "voterOutreachPercent": 63,
+      "grievancesResolved": 217, "grievancesPending": 112,
+      "sentiment": { "positive": 45, "neutral": 32, "negative": 23 },
+      "wards": [
+        { "id": "c3w1", "name": "Malkapur", "voters": 52000, "booths": 58, "outreachPercent": 66, "resolved": 80, "pending": 30, "sentiment": "Positive" },
+        { "id": "c3w2", "name": "Undale", "voters": 47000, "booths": 52, "outreachPercent": 61, "resolved": 65, "pending": 38, "sentiment": "Neutral" },
+        { "id": "c3w3", "name": "Kole", "voters": 55000, "booths": 60, "outreachPercent": 63, "resolved": 72, "pending": 44, "sentiment": "Negative" }
+      ]
+    },
+    {
+      "id": "c4", "name": "Pankaj Bhoyar", "constituency": "Wardha", "region": "Vidarbha",
+      "totalVoters": 166000, "totalBooths": 186, "voterOutreachPercent": 58,
+      "grievancesResolved": 210, "grievancesPending": 138,
+      "sentiment": { "positive": 40, "neutral": 33, "negative": 27 },
+      "wards": [
+        { "id": "c4w1", "name": "Wardha City", "voters": 70000, "booths": 78, "outreachPercent": 58, "resolved": 90, "pending": 55, "sentiment": "Neutral" },
+        { "id": "c4w2", "name": "Sevagram", "voters": 38000, "booths": 44, "outreachPercent": 62, "resolved": 50, "pending": 22, "sentiment": "Positive" },
+        { "id": "c4w3", "name": "Ramnagar", "voters": 58000, "booths": 64, "outreachPercent": 55, "resolved": 70, "pending": 61, "sentiment": "Negative" }
+      ]
+    },
+    {
+      "id": "c5", "name": "Pratap Adsul", "constituency": "Daryapur", "region": "Amravati",
+      "totalVoters": 125000, "totalBooths": 142, "voterOutreachPercent": 57,
+      "grievancesResolved": 145, "grievancesPending": 94,
+      "sentiment": { "positive": 42, "neutral": 31, "negative": 27 },
+      "wards": [
+        { "id": "c5w1", "name": "Daryapur Town", "voters": 45000, "booths": 50, "outreachPercent": 60, "resolved": 55, "pending": 28, "sentiment": "Positive" },
+        { "id": "c5w2", "name": "Anjangaon", "voters": 41000, "booths": 47, "outreachPercent": 57, "resolved": 48, "pending": 31, "sentiment": "Neutral" },
+        { "id": "c5w3", "name": "Yeoda", "voters": 39000, "booths": 45, "outreachPercent": 54, "resolved": 42, "pending": 35, "sentiment": "Negative" }
+      ]
+    },
+    {
+      "id": "c6", "name": "Shambhuraj Desai", "constituency": "Patan", "region": "Satara",
+      "totalVoters": 99000, "totalBooths": 120, "voterOutreachPercent": 61,
+      "grievancesResolved": 143, "grievancesPending": 68,
+      "sentiment": { "positive": 50, "neutral": 30, "negative": 20 },
+      "wards": [
+        { "id": "c6w1", "name": "Patan", "voters": 36000, "booths": 42, "outreachPercent": 64, "resolved": 60, "pending": 20, "sentiment": "Positive" },
+        { "id": "c6w2", "name": "Koyna", "voters": 33000, "booths": 40, "outreachPercent": 59, "resolved": 44, "pending": 26, "sentiment": "Neutral" },
+        { "id": "c6w3", "name": "Tarale", "voters": 30000, "booths": 38, "outreachPercent": 61, "resolved": 39, "pending": 22, "sentiment": "Positive" }
+      ]
+    },
+    {
+      "id": "c7", "name": "Ravindra Chavan", "constituency": "Dombivli", "region": "Thane, MMR",
+      "totalVoters": 234000, "totalBooths": 257, "voterOutreachPercent": 69,
+      "grievancesResolved": 333, "grievancesPending": 130,
+      "sentiment": { "positive": 55, "neutral": 27, "negative": 18 },
+      "wards": [
+        { "id": "c7w1", "name": "Dombivli East", "voters": 88000, "booths": 95, "outreachPercent": 71, "resolved": 130, "pending": 48, "sentiment": "Positive" },
+        { "id": "c7w2", "name": "Dombivli West", "voters": 84000, "booths": 92, "outreachPercent": 67, "resolved": 118, "pending": 52, "sentiment": "Neutral" },
+        { "id": "c7w3", "name": "Thakurli", "voters": 62000, "booths": 70, "outreachPercent": 69, "resolved": 85, "pending": 30, "sentiment": "Positive" }
+      ]
+    }
+  ]
+}
