@@ -89,7 +89,7 @@ Screens never touch Hive or Dio directly.
 ## Setup
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/ShraddhaUmate/constituency_app
 cd constituency_app
 flutter pub get
 flutter run
