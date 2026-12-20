@@ -5,7 +5,7 @@ Leadership can view constituency statistics for 7 political clients, and
 field workers can log citizen grievances **without internet**, then sync
 them later.
 
-- **Author:** Shraddha Mate
+- **Author:** Shraddha Umate
 - **State management:** GetX
 - **Local storage:** Hive
 - **Networking:** Dio (mock REST API)
@@ -133,4 +133,4 @@ Output: `build/app/outputs/flutter-apk/app-release.apk`
 
 ## Demo
 
-Screen recording: <add link here>
+Screen recording: https://drive.google.com/file/d/1ub9xCqSz15q7_63n3ANHl-st5xreTHEp/view?usp=share_link
